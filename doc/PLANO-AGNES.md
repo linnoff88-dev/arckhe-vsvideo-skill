@@ -51,7 +51,7 @@ determinístico** no repo e a skill passa a chamá-lo. Isso torna o retry, o thr
 checagem de tamanho reprodutíveis.
 
 ```
-vsvideo-skill/
+arckhe-vsvideo-skill/
 ├── agnes/
 │   ├── client.py       # POST imagens + POST/poll vídeo, retry 503, throttle 429
 │   ├── antes.py        # img2img: interior finalizado -> before-construction.png
