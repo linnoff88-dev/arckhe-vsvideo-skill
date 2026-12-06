@@ -1,4 +1,4 @@
-[![arckhe-vsvideo-skill — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vsvideo-skill/)
+[![arckhe-vsvideo-skill — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vsvideo-skill/guia/)
 
 # vsvideo-skill — Virtual Staging Video
 
@@ -156,4 +156,4 @@ LAYOUT="one large window on the whole left wall, blank back wall with no opening
 
 ---
 
-ARCKHÉ AI · [https://linnoff88-dev.github.io/arckhe-vsvideo-skill](https://linnoff88-dev.github.io/arckhe-vsvideo-skill)
+ARCKHÉ AI · [https://linnoff88-dev.github.io/arckhe-vsvideo-skill/guia/](https://linnoff88-dev.github.io/arckhe-vsvideo-skill/guia/)
